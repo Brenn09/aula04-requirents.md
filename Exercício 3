@@ -1,0 +1,17 @@
+Exercício (Aplicação - Indicador1) - documento requirements.md no GitHub
+
+Sistema escolhido: Banco
+
+Regras de Negócio (3)
+RN 1: Limite de pix de R$ 1000 das 20h às 6h
+RN 2: Limite de saque de R$ 3000
+RN 3: Atendimento das 8h ás 20h
+
+Requisitos Funcionais (3)
+RF 1: Transferência por Pix e TED
+RF 2: Extrato por PDF.
+RF 3: Fatura do cartão de cédito em PDF.
+
+Requisitos Não-Funcionais (2)
+RNF 1: Funciona em IOS 15 ou superior
+RNF 2: Tamanho do app de 250mb
